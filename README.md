@@ -38,14 +38,14 @@
  <!--[![My Skills](https://skillicons.dev/icons?i=aws,azure,bash,bootstrap,c,cpp,css,django,express,git,github,graphql,html,java,js,linux,mongodb,mysql,nextjs,nodejs,npm,postgres,postman,prisma,py,qt,react,redis,sass,supabase,tailwind,ts,windows,yarn&perline=5)](https://skillicons.dev)
  <!-- <img alt=" " src=" " />-->
 
- <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+ <!--<img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-EA4C89?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
  <img alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-734F96?style=for-the-badge&logo=css3&logoColor=white" />
  <img alt="Javascript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
  <img alt="Java" src="https://img.shields.io/badge/-Java-43853d?style=for-the-badge&logo=Java&logoColor=white" /> 
  <img alt="Java" src="https://img.shields.io/badge/-Java-43853d?style=flat-square&logo=Java&logoColor=white" /> -->
- <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-0078D6?style=for-the-badge&logo=Bootstrap&logoColor=white" />
+ <!--<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-0078D6?style=for-the-badge&logo=Bootstrap&logoColor=white" />
  <img alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
   <img alt="git" src="https://img.shields.io/badge/Git-EA4C89?style=for-the-badge&logo=github&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-00599C?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -57,10 +57,10 @@
  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=for-the-badge&logo=react&logoColor=white" />
  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white" />
 
-</p> 
+</p> -->
 
 <p>
- <!--
+
 <a href="https://www.programiz.com/c-programming" target="_blank">  
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40"/>
 </a>
