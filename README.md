@@ -38,7 +38,7 @@
  <!--[![My Skills](https://skillicons.dev/icons?i=aws,azure,bash,bootstrap,c,cpp,css,django,express,git,github,graphql,html,java,js,linux,mongodb,mysql,nextjs,nodejs,npm,postgres,postman,prisma,py,qt,react,redis,sass,supabase,tailwind,ts,windows,yarn&perline=5)](https://skillicons.dev)
  <!-- <img alt=" " src=" " />-->
 
- <!--<img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+ <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-EA4C89?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
  <img alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-734F96?style=for-the-badge&logo=css3&logoColor=white" />
