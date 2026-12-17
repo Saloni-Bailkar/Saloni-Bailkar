@@ -123,10 +123,15 @@
 
 ## My Stats :chart_with_upwards_trend:
 <p align="center"> 
- <a href="https://github.com/Saloni-Bailkar/github-stats">
+ ![](https://github.com/[USERNAME]/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/[USERNAME]/github-stats/blob/generated/overview.svg#gh-light-mode-only)
+![](https://github.com/[USERNAME]/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/[USERNAME]/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+[Created by `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
+ <!-- <a href="https://github.com/Saloni-Bailkar/github-stats">
 <img src="https://github.com/Saloni-Bailkar/github-stats/blob/master/generated/overview.svg#gh-light-mode-only" /> 
 <br>
-<img src="https://github.com/Saloni-Bailkar/github-stats/blob/master/generated/languages.svg#gh-light-mode-only" />
+<img src="https://github.com/Saloni-Bailkar/github-stats/blob/master/generated/languages.svg#gh-light-mode-only" /> -->
 </p>
 
 <!---
