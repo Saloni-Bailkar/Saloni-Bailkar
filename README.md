@@ -100,7 +100,7 @@
  <a href="https://www.shellscript.sh/" target="_blank">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Bash_Logo_Colored.svg/1200px-Bash_Logo_Colored.svg.png" alt="Shell" width="45" height="40"/>
 </a>  -->
- -->
+ 
 <!--
 <a href="" target="_blank">
 <img src="https://seeklogo.com/images/D/django-logo-4C5ECF7036-seeklogo.com.png" alt="Django" width="40" height="40"/> 
