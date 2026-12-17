@@ -88,7 +88,7 @@
   <a href="https://www.linux.org/" target="_blank">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
 </a>
- <a href="https://getbootstrap.com/" target="_blank">
+ <!-- <a href="https://getbootstrap.com/" target="_blank">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" height="40"/> 
 </a>
  <a href="https://reactjs.org/" target="_blank">
@@ -99,7 +99,7 @@
 </a> 
  <a href="https://www.shellscript.sh/" target="_blank">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Bash_Logo_Colored.svg/1200px-Bash_Logo_Colored.svg.png" alt="Shell" width="45" height="40"/>
-</a> 
+</a>  -->
  -->
 <!--
 <a href="" target="_blank">
