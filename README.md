@@ -124,9 +124,9 @@
 ## My Stats :chart_with_upwards_trend:
 <p align="center"> 
  <a href="https://github.com/Saloni-Bailkar/github-stats">
-<img src="https://github.com/Saloni-Bailkar/github-stats/blob/generated/overview.svg#gh-light-mode-only" /> 
+<img src="https://github.com/Saloni-Bailkar/github-stats/blob/generated/overview.svg#gh-dark-mode-only" /> 
 <br>
-<img src="https://github.com/Saloni-Bailkar/github-stats/blob/generated/languages.svg#gh-light-mode-only" />
+<img src="https://github.com/Saloni-Bailkar/github-stats/blob/generated/languages.svg#gh-dark-mode-only" />
 </p>
 
 <!---
